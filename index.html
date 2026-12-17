@@ -1,210 +1,125 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="icon" href="favicon.ico" type="image/x-icon">
-        <link rel="stylesheet" href="assets/css/styles.css">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Rafay is an aspiring IT business analyst who turns complex business needs into clear, practical technology solutions."
+    />
+    <meta name="theme-color" content="#000000" />
+    <title>Rafay — Aspiring IT Business Analyst</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-        <!-- =====BOX ICONS===== -->
-        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+    <header class="site-header">
+      <a class="wordmark" href="#intro" aria-label="Rafay, home">
+        <span class="wordmark-mark">R.</span>
+        <span>RAFAY<span class="wordmark-period">.</span></span>
+      </a>
+      <a class="header-email" href="mailto:therafayalii@gmail.com">therafayalii@gmail.com</a>
+    </header>
 
-        <title>Abdul Rafay</title>
-    </head>
-    <body>
-        <!--===== HEADER =====-->
-        <header class="l-header">
-            <nav class="nav bd-grid">
-                <div class="nav__toggle" id="nav-toggle" aria-label="Open navigation" role="button" tabindex="0">
-                    <i class='bx bx-menu'></i>
-                </div>
+    <main id="main">
+      <section class="hero section-wrap" id="intro" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</p>
+          <h1 id="hero-title">
+            Aspiring IT<br />
+            Business <em>Analyst</em>
+          </h1>
+          <p class="hero-description">
+            I’m Rafay, an aspiring IT Business Analyst connecting people, processes, and technology
+            to make good ideas work in the real world.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-secondary" href="https://www.linkedin.com/in/therafayali/" target="_blank" rel="noopener noreferrer">
+              LinkedIn <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-secondary" href="https://github.com/Abrafay01" target="_blank" rel="noopener noreferrer">
+              GitHub <span aria-hidden="true">↗</span>
+            </a>
+            <span class="button button-secondary button-disabled" aria-disabled="true">
+              Resume <span class="button-status">SOON</span>
+            </span>
+            <a class="button button-primary" href="#skills">
+              Skills <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
 
-                <div>
-                    <a href="#" class="nav__logo">Abdul Rafay</a>
-                </div>
+        <div class="hero-visual" aria-label="Portrait of Rafay">
+          <div class="portrait-frame">
+            <div class="portrait-caption">ASPIRING IT BUSINESS ANALYST</div>
+            <img class="portrait" src="Images/rafay-nobg.png" alt="Rafay, aspiring IT business analyst" />
+          </div>
+        </div>
 
-                <div class="nav__menu" id="nav-menu">
-                    <ul class="nav__list">
-                        <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
-                        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
-                        <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
-                        <li class="nav__item"><a href="#work" class="nav__link">Work</a></li>
-                        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
-                    </ul>
-                    <div class="nav__menu-actions">
-                        <a href="admin.html" class="button button--outline nav__admin-button">Admin Panel</a>
-                    </div>
-                </div>
+        <a class="scroll-cue" href="#skills">
+          <span class="scroll-cue-line"></span>
+          SCROLL TO EXPLORE
+        </a>
+      </section>
 
-            </nav>
-        </header>
-        <div class="nav__overlay" id="nav-overlay" aria-hidden="true"></div>
-
-        <main class="l-main">
-            <!--===== HOME =====-->
-            <section class="home bd-grid" id="home">
-                <div class="home__data">
-                    <h1 class="home__title">Hi,<br>I'm <span class="home__title-color">Abdul Rafay</span><br>Full Stack Developer</h1>
-
-                    <div class="home__cta">
-                        <a href="#contact" class="button">Contact</a>
-                        <a href="errors.html" class="button button--outline">Problem Log</a>
-                    </div>
-                </div>
-
-                <div class="home__social">
-                    <a href="https://www.linkedin.com/in/therafayali/" class="home__social-icon" target="_blank"><i class='bx bxl-linkedin'></i></a>
-                    <a href="https://www.behance.net/syedabali7" class="home__social-icon" target="_blank"><i class='bx bxl-behance' ></i></a>
-                    <a href="https://github.com/Abrafay01" class="home__social-icon" target="_blank"><i class='bx bxl-github' ></i></a>
-                </div>
-
-                <div class="home__img">
-                    <svg class="home__blob" viewBox="0 0 479 467" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                        <mask id="mask0" mask-type="alpha">
-                            <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
-                        </mask>
-                        <g mask="url(#mask0)">
-                            <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
-                            <image class="home__blob-img" x="50" y="60" href="assets/img/perfil.png"/>
-                        </g>
-                    </svg>
-                </div>
-            </section>
-
-            <!--===== ABOUT =====-->
-            <section class="about section " id="about">
-                <h2 class="section-title">About</h2>
-
-                <div class="about__container bd-grid">
-                    <div class="about__img">
-                        <svg class="about__blob" viewBox="0 0 479 467" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                            <mask id="aboutMask" mask-type="alpha">
-                                <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
-                            </mask>
-                            <g mask="url(#aboutMask)">
-                                <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
-                                <image class="about__blob-img" x="50" y="60" href="assets/img/perfil.png"/>
-                            </g>
-                        </svg>
-                    </div>
-                    
-                    <div>
-                        <h2 class="about__subtitle">I'm Abdul Rafay</h2>
-                        <p class="about__text">I am a student of BS Computer Science. I am learning full-stack development. Mastering my skills in both frontend and backend development.</p>           
-                    </div>                                   
-                </div>
-            </section>
-
-            <!--===== SKILLS =====-->
-            <section class="skills section" id="skills">
-                <h2 class="section-title">Skills</h2>
-
-                <div class="skills__container bd-grid">          
-                    <div>
-                        <h2 class="skills__subtitle">Professional Skills</h2>
-                        <p class="skills__text">Currently building a strong foundation in programming through my BSCS studies, with hands-on experience in core concepts like problem-solving, logic building, and writing clean code.</p>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-html5 skills__icon'></i>
-                                <span class="skills__name">HTML5</span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-css3 skills__icon'></i>
-                                <span class="skills__name">CSS3</span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-javascript skills__icon'></i>
-                                <span class="skills__name">JavaScript</span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxs-terminal skills__icon'></i>
-                                <span class="skills__name">C++</span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bx-data skills__icon'></i>
-                                <span class="skills__name">SQLite</span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-git skills__icon'></i>
-                                <span class="skills__name">Git & GitHub</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div>              
-                        <img src="assets/img/work3.jpg" alt="" class="skills__img">
-                    </div>
-                </div>
-            </section>
-
-            <!--===== WORK =====-->
-            <section class="work section" id="work">
-                <h2 class="section-title">Work</h2>
-
-                <div class="work__container bd-grid">
-                    <a href="" class="work__img">
-                        <img src="assets/img/work1.jpg" alt="">
-                    </a>
-                    <a href="" class="work__img">
-                        <img src="assets/img/work2.jpg" alt="">
-                    </a>
-                    <a href="" class="work__img">
-                        <img src="assets/img/work3.jpg" alt="">
-                    </a>
-                    <a href="" class="work__img">
-                        <img src="assets/img/work4.jpg" alt="">
-                    </a>
-                    <a href="" class="work__img">
-                        <img src="assets/img/work5.jpg" alt="">
-                    </a>
-                    <a href="" class="work__img">
-                        <img src="assets/img/work6.jpg" alt="">
-                    </a>
-                </div>
-            </section>
-
-            <!--===== CONTACT =====-->
-            <section class="contact section" id="contact">
-                <h2 class="section-title">Contact</h2>
-
-                <div class="contact__container bd-grid">
-                    <form action="https://api.web3forms.com/submit" method="POST" class="contact__form">
-                        <input type="hidden" name="access_key" value="e90e4204-e818-42a1-ae3e-9aaed61a8d6a">
-                        <input type="text" name="name" class="contact__input" placeholder="Name" required>
-                        <input type="email" name="email" class="contact__input" placeholder="Email" required>
-                        <textarea name="message" class="contact__input" rows="10" placeholder="Message" required></textarea>
-                        <button type="submit" class="contact__button button">Submit Form</button>
-                    </form>
-                </div>
-            </section>
-        </main>
-
-        <!--===== FOOTER =====-->
-        <footer class="footer">
-            <p class="footer__title">Abdul Rafay</p>
-            <div class="footer__social">
-                <a href="#" class="footer__icon"><i class='bx bxl-facebook' ></i></a>
-                <a href="https://www.instagram.com/therafayali/" class="footer__icon" target="_blank"><i class='bx bxl-instagram' ></i></a>
-                <a href="#" class="footer__icon"><i class='bx bxl-twitter' ></i></a>
+      <section class="skills section-pad" id="skills" aria-labelledby="skills-title">
+        <div class="section-wrap">
+          <div class="section-label">
+            <span>01 / SKILLS</span>
+            <span class="section-label-line"></span>
+          </div>
+          <div class="skills-heading">
+            <div>
+              <p class="eyebrow">BUSINESS ANALYSIS</p>
+              <h2 id="skills-title">Skills I bring to the <em>table.</em></h2>
             </div>
-            <p class="footer__copy">&#169; www.rafay.live</p>
-        </footer>
-
-
-        <!--===== SCROLL REVEAL =====-->
-        <script src="https://unpkg.com/scrollreveal"></script>
-
-        <!--===== MAIN JS =====-->
-        <script src="assets/js/main.js"></script>
-    </body>
+            <p class="skills-intro">
+              A growing toolkit in business analysis, stakeholder collaboration, and technical
+              problem-solving—focused on turning business needs into practical solutions.
+            </p>
+          </div>
+          <ul class="skills-list">
+            <li>Microsoft Excel</li>
+            <li>SQL</li>
+            <li>Power BI</li>
+            <li>Tableau</li>
+            <li>Jira</li>
+            <li>Azure DevOps</li>
+            <li>Confluence</li>
+            <li>SharePoint</li>
+            <li>Microsoft Visio</li>
+            <li>Miro</li>
+            <li>Lucidchart</li>
+            <li>Draw.io</li>
+            <li>Figma</li>
+            <li>Balsamiq</li>
+            <li>Requirements elicitation</li>
+            <li>Requirements analysis</li>
+            <li>User stories &amp; use cases</li>
+            <li>Acceptance criteria</li>
+            <li>Stakeholder analysis</li>
+            <li>Process mapping (BPMN)</li>
+            <li>UML modeling</li>
+            <li>Gap &amp; impact analysis</li>
+            <li>Data analysis &amp; mapping</li>
+            <li>API &amp; integration basics</li>
+            <li>Agile / Scrum / Kanban</li>
+            <li>User acceptance testing (UAT)</li>
+            <li>Technical documentation</li>
+            <li>Facilitation &amp; communication</li>
+            <li>Critical thinking</li>
+            <li>Problem solving</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
