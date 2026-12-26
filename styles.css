@@ -460,25 +460,71 @@ h2 em {
   line-height: 1.8;
 }
 
-.skills-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.7rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
 }
 
-.skills-list li {
-  display: inline-flex;
-  min-height: 44px;
-  align-items: center;
-  padding: 0.65rem 0.9rem;
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.skill-group,
+.detail-card {
+  min-width: 0;
+  padding: 1.4rem;
   border: 1px solid var(--line);
-  background: rgba(0, 0, 0, 0.2);
-  color: var(--cream);
-  font-size: 0.78rem;
-  line-height: 1.4;
+  background: rgba(0, 0, 0, 0.16);
+}
+
+.skill-group h3 {
+  margin-bottom: 0.85rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.skill-group p,
+.detail-card > p:not(.eyebrow) {
+  margin-bottom: 0.75rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.skill-group p:last-child,
+.detail-card > p:last-child {
+  margin-bottom: 0;
+}
+
+.placeholder {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.detail-line {
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--line);
+}
+
+.details {
+  background: var(--black);
+}
+
+.details-grid {
+  margin-top: 3rem;
+}
+
+.detail-card h2 {
+  margin-bottom: 0.85rem;
+  font-size: 1.8rem;
+  line-height: 1.15;
+}
+
+.detail-card .eyebrow {
+  margin-bottom: 0.9rem;
 }
 
 .about-grid {
@@ -1032,6 +1078,15 @@ h2 em {
     gap: 1.5rem;
     padding-top: 3rem;
     padding-bottom: 2.5rem;
+  }
+
+  .skill-groups,
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .details-grid {
+    margin-top: 2.5rem;
   }
 
   .skills h2 {
